@@ -1,0 +1,27 @@
+
+body 
+{
+  font-family: Arial, sans-serif;
+  background-color: #ffffff; 
+  color: #333;
+  text-align: center;
+  padding: 40px;
+}
+
+h1 
+{
+  color: black;
+}
+a 
+{
+  color: #339ce3;
+  text-decoration: none;
+}
+p
+{
+   color: gray;
+}
+a:hover 
+{
+  text-decoration: underline;
+}
